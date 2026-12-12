@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Developer Misery Index</title>
+    <link>https://www.raggedydoc.com/tools/misery-index/</link>
+    <description>Reliability tracking for Claude, ChatGPT, Gemini and Copilot from status pages and developer complaints. Posts only when the score rises by a point or more, or dies back down.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 02:16:57 GMT</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://raw.githubusercontent.com/aschau/misery-data/data/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://www.raggedydoc.com/tools/misery-index/favicon.png</url>
+      <title>AI Developer Misery Index</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+    </image>
+    <item>
+      <title>Misery Index died down to 1.0/10 — ALL CLEAR (was 2.0)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-calm-2026-12-11T02:16:57.203Z</guid>
+      <pubDate>Fri, 11 Dec 2026 02:16:57 GMT</pubDate>
+      <description>Score: 1.0/10 (ALL CLEAR). Average of four. Worst: OpenAI 1.5. Claude 0.7, OpenAI 1.5, Gemini 0.9, Copilot 0.9.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index rose from 0.9 to 2.0/10 — MINOR GRUMBLING (worst: Claude 4.7)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-rise-2026-12-11T01:16:56.639Z</guid>
+      <pubDate>Fri, 11 Dec 2026 01:16:56 GMT</pubDate>
+      <description>Score: 2.0/10 (MINOR GRUMBLING). Average of four. Worst: Claude 4.7. Claude 4.7, OpenAI 1.5, Gemini 0.9, Copilot 0.7. Open incidents: Claude: Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index died down to 1.0/10 — ALL CLEAR (was 1.5)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-calm-2026-12-10T20:16:58.030Z</guid>
+      <pubDate>Thu, 10 Dec 2026 20:16:58 GMT</pubDate>
+      <description>Score: 1.0/10 (ALL CLEAR). Average of four. Worst: Gemini 1.6. Claude 0.4, OpenAI 1.5, Gemini 1.6, Copilot 0.3.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index rose from 0.5 to 1.5/10 — MINOR GRUMBLING (worst: Copilot 3.0)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-rise-2026-12-10T18:16:56.403Z</guid>
+      <pubDate>Thu, 10 Dec 2026 18:16:56 GMT</pubDate>
+      <description>Score: 1.5/10 (MINOR GRUMBLING). Average of four. Worst: Copilot 3.0. Claude 0.0, OpenAI 1.5, Gemini 1.6, Copilot 3.0. Open incidents: Copilot: Incident with Copilot.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index died down to 0.8/10 — ALL CLEAR (was 1.5)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-calm-2026-12-10T11:32:46.815Z</guid>
+      <pubDate>Thu, 10 Dec 2026 11:32:46 GMT</pubDate>
+      <description>Score: 0.8/10 (ALL CLEAR). Average of four. Worst: Gemini 1.6. Claude 1.1, OpenAI 0.6, Gemini 1.6, Copilot 0.0.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index rose from 0.4 to 1.5/10 — MINOR GRUMBLING (worst: OpenAI 3.3)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-rise-2026-12-10T10:02:30.710Z</guid>
+      <pubDate>Thu, 10 Dec 2026 10:02:30 GMT</pubDate>
+      <description>Score: 1.5/10 (MINOR GRUMBLING). Average of four. Worst: OpenAI 3.3. Claude 1.2, OpenAI 3.3, Gemini 1.6, Copilot 0.0. Open incidents: OpenAI: Elevated errors across ChatGPT web.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index died down to 0.5/10 — ALL CLEAR (was 1.1)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-calm-2026-12-09T03:02:31.794Z</guid>
+      <pubDate>Wed, 09 Dec 2026 03:02:31 GMT</pubDate>
+      <description>Score: 0.5/10 (ALL CLEAR). Average of four. Worst: Claude 2.0. Claude 2.0, OpenAI 0.0, Gemini 0.0, Copilot 0.0.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index rose from 0.1 to 1.1/10 — MINOR GRUMBLING (worst: Claude 4.4)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-rise-2026-12-09T01:46:53.945Z</guid>
+      <pubDate>Wed, 09 Dec 2026 01:46:53 GMT</pubDate>
+      <description>Score: 1.1/10 (MINOR GRUMBLING). Average of four. Worst: Claude 4.4. Claude 4.4, OpenAI 0.0, Gemini 0.0, Copilot 0.0. Open incidents: Claude: Some users unable to make purchases in the Claude iOS app.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index died down to 0.2/10 — ALL CLEAR (was 1.8)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-calm-2026-12-07T09:16:50.713Z</guid>
+      <pubDate>Mon, 07 Dec 2026 09:16:50 GMT</pubDate>
+      <description>Score: 0.2/10 (ALL CLEAR). Average of four. Worst: Copilot 0.6. Claude 0.3, OpenAI 0.0, Gemini 0.0, Copilot 0.6. Open incidents: OpenAI: Elevated errors with ChatGPT conversations; OpenAI: Intermittent errors starting and resuming Codex Cloud tasks.</description>
+      <category>misery-score</category>
+    </item>
+    <item>
+      <title>Misery Index rose from 0.1 to 1.8/10 — MINOR GRUMBLING (worst: Claude 6.0)</title>
+      <link>https://www.raggedydoc.com/tools/misery-index/</link>
+      <guid isPermaLink="false">misery-rise-2026-12-07T07:46:49.302Z</guid>
+      <pubDate>Mon, 07 Dec 2026 07:46:49 GMT</pubDate>
+      <description>Score: 1.8/10 (MINOR GRUMBLING). Average of four. Worst: Claude 6.0. Claude 6.0, OpenAI 0.0, Gemini 0.0, Copilot 1.1. Open incidents: Claude: Elevated errors for multiple models; OpenAI: Elevated errors with ChatGPT conversations; OpenAI: Intermittent errors starting and resuming Codex Cloud tasks.</description>
+      <category>misery-score</category>
+    </item>
+  </channel>
+</rss>
